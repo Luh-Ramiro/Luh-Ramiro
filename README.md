@@ -4,7 +4,7 @@
 
 <p align="center">
   📍 João Pessoa, Paraíba, Brasil<br>
-  🎓 Graduanda no último período de Sistemas para Internet (UNIESP)<br>
+  🎓 𝙶𝚛𝚊𝚍𝚞𝚊𝚍𝚊 𝚎𝚖 𝚂𝚒𝚜𝚝𝚎𝚖𝚊𝚜 𝚙𝚊𝚛𝚊 𝙸𝚗𝚝𝚎𝚛𝚗𝚎𝚝<br>
   🤖 Pós-graduanda em Engenharia de Software & IA
 </p>
 
