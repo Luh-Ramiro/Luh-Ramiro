@@ -5,7 +5,7 @@
 <p align="center">
   📍 João Pessoa, Paraíba, Brasil<br>
   🎓 𝙶𝚛𝚊𝚍𝚞𝚊𝚍𝚊 𝚎𝚖 𝚂𝚒𝚜𝚝𝚎𝚖𝚊𝚜 𝚙𝚊𝚛𝚊 𝙸𝚗𝚝𝚎𝚛𝚗𝚎𝚝<br>
-  🤖 Pós-graduanda em Engenharia de Software & IA
+  🤖 Pós-graduanda em 𝙴𝚗𝚐𝚎𝚗𝚑𝚊𝚛𝚒𝚊 𝚍𝚎 𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙵𝚞𝚕𝚕 𝚂𝚝𝚊𝚌𝚔, 𝙰𝚛𝚚𝚞𝚒𝚝𝚎𝚝𝚞𝚛𝚊  𝚎 𝙸𝙰
 </p>
 
 ---
